@@ -1,0 +1,19 @@
+{
+  "name": "fenghe-analysis",
+  "description": "风和投资3C3D5M3T分析框架 - 基于风和基金创始人胡猛的投资哲学构建的系统化公司分析插件",
+  "version": "1.0.0",
+  "author": {
+    "name": "guangfeizhao",
+    "email": ""
+  },
+  "repository": "https://github.com/guangfeizhao/fenghe-analysis",
+  "skills": ["./skills"],
+  "keywords": [
+    "investment",
+    "analysis",
+    "finance",
+    "股票分析",
+    "投资研究",
+    "风和基金"
+  ]
+}
